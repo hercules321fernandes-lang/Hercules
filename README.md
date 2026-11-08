@@ -95,17 +95,6 @@ Sou uma pessoa **disciplinada**: cultivo o hábito de ler livros e de **treinar 
 
 ---
 
-<h3 align="center">Github Stats</h3>
-
-<p align="center">
-  <img height="190" src="https://stats.pphat.top/languages?username=pangeran-droid&type=card" />
-  <img height="190" src="https://stats.pphat.top/languages?username=pangeran-droid&type=pie" />
-</p>
-
-<br>
-
----
-
 <h3 align="center">Tech Stack & Tools</h3>
 
 <p align="center">
